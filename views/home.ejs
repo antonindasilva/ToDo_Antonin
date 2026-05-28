@@ -8,7 +8,33 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hello world ! <%= user.prenom + " " + user.nom %></h1>
-    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus quos aliquam minus possimus recusandae. Placeat expedita nihil esse enim quidem ipsam, labore id, quam et cupiditate, tenetur accusantium doloribus natus.</p>
+    <h1>Mes To Do</h1>
+
+    <a href="/ajouter">Ajouter une tâche</a>
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>Deadline</th>
+                <th>Priorité</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Faire un commit</td>
+                <td>27/05/2026 à 13h</td>
+                <td>Haute</td>
+                <td>
+                    <a href="/modifier/">Modifier</a>
+                    <a href="/modifier/">Supprimer</a>
+                </td>
+            </tr> 
+
+        </tbody>
+
+
+
+    </table>
 </body>
 </html>
